@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-    <img src="assets/hero.svg" width="800" alt="Grok Bot Trader, a Hyperliquid trading desk for Grok Bot. Your trading desk, fully staffed. A ticket moves along the trading floor from the Desk Lead and analysts to the Risk Manager, waits for your approval, then the Execution Trader sends it once to Hyperliquid and the Trade Reviewer records it.">
-  </picture>
-</p>
+<h1 align="center">Grok Bot Trader</h1>
 
 <p align="center">
   <a href="https://github.com/stephanes-dev/grok-bot-trader/releases"><img src="https://img.shields.io/github/v/release/stephanes-dev/grok-bot-trader?style=flat-square&labelColor=071815&color=1d4a43&label=release" alt="Latest release"></a>
@@ -30,12 +25,6 @@ To find the venue for a ticker, run `python3 scripts/opening_bell.py --find TSLA
 For an agent or shell pipeline, add `--json`. Run `python3 scripts/opening_bell.py --schema` to inspect the output fields and exit codes offline.
 
 A live ETH snapshot from Hyperliquid's public `/info` endpoint: price, funding, open interest, spread and depth. No wallet, account or key; only Python 3's standard library.
-
-<p align="center">
-  <img src="assets/opening-bell.gif" width="800" alt="Recorded output of python3 scripts/opening_bell.py --coin ETH showing a sourced market snapshot with prices, funding and book depth.">
-</p>
-
-Recorded on 17 November 2026 at 12:09 UTC. Run it yourself for current figures.
 
 ## Start
 
