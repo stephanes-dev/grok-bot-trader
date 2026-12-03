@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "grok-bot-trader",
+  "description": "Turn your Grok Bot into a Hyperliquid trading desk: seven specialist roles with full system prompts and seventeen skills for working with Hyperliquid. Includes a zero-key Opening Bell and desk doctor.",
+  "version": "1.10.2",
+  "author": {"name": "stephanes-dev", "url": "https://github.com/stephanes-dev"},
+  "license": "MIT",
+  "repository": "https://github.com/stephanes-dev/grok-bot-trader",
+  "keywords": ["grok-bot", "hyperliquid", "trading-desk", "agents", "agent-skills"]
+}

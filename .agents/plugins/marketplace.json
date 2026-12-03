@@ -1,0 +1,21 @@
+{
+  "name": "grok-bot-trader",
+  "interface": {
+    "displayName": "Grok Bot Trader"
+  },
+  "plugins": [
+    {
+      "name": "grok-bot-trader",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stephanes-dev/grok-bot-trader.git",
+        "ref": "v1.10.2"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance"
+    }
+  ]
+}

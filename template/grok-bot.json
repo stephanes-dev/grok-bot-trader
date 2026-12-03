@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "status": "ready-to-publish",
+  "publicShareUrl": null,
+  "name": "Grok Bot Trader Desk Lead",
+  "title": "Seven-agent Hyperliquid trading desk",
+  "description": "Builds and verifies a seven-agent Hyperliquid trading desk from the reviewed Grok Bot Trader v1.10.2 release. Starts research-only with live public market data: no wallet, secret or order.",
+  "author": "stephanes-dev",
+  "avatar": "assets/mascot.jpg",
+  "startMessage": "Start the desk.",
+  "source": {
+    "repository": "https://github.com/stephanes-dev/grok-bot-trader",
+    "release": "v1.10.2",
+    "bootstrap": "https://github.com/stephanes-dev/grok-bot-trader/blob/v1.10.2/skills/grok-bot-trader-bootstrap/SKILL.md",
+    "runbook": "https://github.com/stephanes-dev/grok-bot-trader/blob/v1.10.2/SETUP.md"
+  },
+  "templateSkillNames": [
+    "grok-bot-trader-bootstrap"
+  ],
+  "skills": [
+    {"name": "desk-execution-protocol", "path": "skills/desk-execution-protocol/SKILL.md", "sha256": "a3184a6b8e69529931895dbf3df3f09b5586c6c937573b5c3245595999459cb3"},
+    {"name": "desk-incident-response", "path": "skills/desk-incident-response/SKILL.md", "sha256": "9d7f631455ab02f8e69250e3b3b8cfa05a7f52e1febeaba82f68c200979575d8"},
+    {"name": "desk-monitoring", "path": "skills/desk-monitoring/SKILL.md", "sha256": "4897f51910d816f9b0e8e8a61d94cdf0597f5ef0c3ea520956d9be7e27c37364"},
+    {"name": "desk-operating-model", "path": "skills/desk-operating-model/SKILL.md", "sha256": "72ebbc0c901ad32fd512fca7680f89213e365ec6893ebc38f1cea9dee7806f0f"},
+    {"name": "desk-post-trade-review", "path": "skills/desk-post-trade-review/SKILL.md", "sha256": "a8831d02d880e07d7d1822e87acb2a555e4e53dec50fe708293e1a221f0d67e4"},
+    {"name": "desk-risk-limits", "path": "skills/desk-risk-limits/SKILL.md", "sha256": "a1c358cdb4bc07fb63e26b72c4b80d99bdee269d65c32eba9c70e12320e9c881"},
+    {"name": "desk-strategy-lab", "path": "skills/desk-strategy-lab/SKILL.md", "sha256": "607c259bac471eef8cb30ea4064e94067561991cf8025a281ef10180150251c5"},
+    {"name": "desk-trade-lifecycle", "path": "skills/desk-trade-lifecycle/SKILL.md", "sha256": "2556575a0fdf68fb58accc2f251f93c82b203cb018f99b3f3fac21fe87619c54"},
+    {"name": "grok-bot-trader-bootstrap", "path": "skills/grok-bot-trader-bootstrap/SKILL.md", "sha256": "e792384ddceca6be328924ac772dc15d272ed38af7923f5f41108f3b7a56594a"},
+    {"name": "hyperliquid-account", "path": "skills/hyperliquid-account/SKILL.md", "sha256": "103b2f50990e2c6d606adddcf29f503d22c80810b1b292117d83814d8eaf6f68"},
+    {"name": "hyperliquid-advanced", "path": "skills/hyperliquid-advanced/SKILL.md", "sha256": "ce9810776a3aa53efde8a5d3f5304696cbaf2963de461b70158da6fe784ec407"},
+    {"name": "hyperliquid-api-reference", "path": "skills/hyperliquid-api-reference/SKILL.md", "sha256": "847fa7c76b6d73a9a3a2975c69171c4974ab75fd86fe14849481102a9883f9ad"},
+    {"name": "hyperliquid-market-data", "path": "skills/hyperliquid-market-data/SKILL.md", "sha256": "993e02f3ed9af60a455e361ab4154edad854f350258e990af55c04f6de4fa293"},
+    {"name": "hyperliquid-orders", "path": "skills/hyperliquid-orders/SKILL.md", "sha256": "af6933d82d67e87d93cd61354f60a632ed6807087245d22f7fb81c5b5b29001f"},
+    {"name": "hyperliquid-positions", "path": "skills/hyperliquid-positions/SKILL.md", "sha256": "c4a465e1daa417864e84eaeabc12ecfc6eb56aa8e71233a481f9b72296aed6b8"},
+    {"name": "hyperliquid-setup", "path": "skills/hyperliquid-setup/SKILL.md", "sha256": "e8bb8c91bcbe6579872be98027092708ed4dd80106fe6cfd982a6bc0b333ddc1"},
+    {"name": "hyperliquid-websocket", "path": "skills/hyperliquid-websocket/SKILL.md", "sha256": "be2a56c3ad01db2ba699db41af4c206992c125e87c05c21ec7234b98ce949c26"}
+  ],
+  "plugins": [],
+  "memories": [],
+  "routines": []
+}

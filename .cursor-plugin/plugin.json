@@ -1,0 +1,16 @@
+{
+  "name": "grok-bot-trader",
+  "description": "Hyperliquid trading desk roles and skills.",
+  "version": "1.10.2",
+  "author": {
+    "name": "stephanes-dev"
+  },
+  "homepage": "https://github.com/stephanes-dev/grok-bot-trader",
+  "repository": "https://github.com/stephanes-dev/grok-bot-trader",
+  "license": "MIT",
+  "logo": "assets/mascot-320.jpg",
+  "keywords": ["grok-bot", "hyperliquid", "trading-desk", "agents"],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "rules": "./rules/"
+}

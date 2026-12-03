@@ -1,0 +1,26 @@
+{
+  "name": "grok-bot-trader",
+  "description": "Hyperliquid trading desk for Grok Build",
+  "owner": {
+    "name": "stephanes-dev"
+  },
+  "plugins": [
+    {
+      "name": "grok-bot-trader",
+      "description": "Turn Grok Build into a 7-role Hyperliquid trading desk: research, risk, execution and review.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/stephanes-dev/grok-bot-trader.git",
+        "ref": "v1.10.2"
+      },
+      "homepage": "https://github.com/stephanes-dev/grok-bot-trader",
+      "keywords": ["grok-bot-trader", "hyperliquid", "trading desk", "grok bot"],
+      "version": "1.10.2",
+      "author": {
+        "name": "stephanes-dev"
+      },
+      "tags": ["trading", "hyperliquid", "agents"]
+    }
+  ]
+}
