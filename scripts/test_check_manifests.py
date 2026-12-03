@@ -118,12 +118,8 @@ def marketplace_drops_documented_plugin(root):
 
 def documented_skills_sh_plugin_slug(root):
     """skills.sh indexes skill directories; the plugin id is not one of them."""
-    replace(
-        root,
-        "README.md",
-        "https://www.skills.sh/stephanes-dev/grok-bot-trader)",
-        "https://www.skills.sh/stephanes-dev/grok-bot-trader/grok-bot-trader)",
-    )
+    with open(os.path.join(root, "README.md"), "a", encoding="utf-8") as fh:
+        fh.write("\n[skills.sh](https://www.skills.sh/stephanes-dev/grok-bot-trader/grok-bot-trader)\n")
     return "README.md", "is not a skill"
 
 
